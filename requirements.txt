@@ -1,0 +1,8 @@
+﻿httpx
+beautifulsoup4
+protego
+playwright
+PyMuPDF
+psutil
+streamlit
+pandas

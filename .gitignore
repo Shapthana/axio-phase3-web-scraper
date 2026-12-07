@@ -1,0 +1,11 @@
+﻿.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+output/
+backups/
+*.log
+.streamlit/secrets.toml
+phase3_scraper_v1_backup.py
