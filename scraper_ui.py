@@ -234,7 +234,7 @@ else:
                     "Characters": len(p.get("full_text", ""))
                 }
                 for p in records
-            ]), use_container_width=True)
+            ]), width='stretch')
 
         with tabs[2]:
 
@@ -262,7 +262,7 @@ else:
 
             st.dataframe(
                 pd.DataFrame(list(links.values())),
-                use_container_width=True
+                width='stretch'
             )
 
         with tabs[5]:
@@ -293,4 +293,5 @@ else:
         st.code("\n".join(
             st.session_state.get("logs", [])
         ))
+
 
